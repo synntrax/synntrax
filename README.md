@@ -4,6 +4,8 @@
 
 I recently finished an MSc in Data Science and Machine Learning at Queen Mary University of London (Merit, graduating December 2026). I build, tune and evaluate deep learning and machine learning models in Python. I also like shipping full products end to end, from data pipelines to desktop apps and websites.
 
+I use AI coding tools as part of my workflow to ship features quickly. I stay responsible for the architecture, review every change and back it with tests. That's how I built [Agris](https://agris-beta.vercel.app/), a Rust, TypeScript and Python product, on my own.
+
 ## Featured projects
 
 ### [Agris](https://agris-beta.vercel.app/): loot tracker and community statistics platform
